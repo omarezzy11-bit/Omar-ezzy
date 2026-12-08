@@ -1,0 +1,6 @@
+{
+  "name": "مرسى | MARSA",
+  "description": "منصة مرسى - كل احتياجاتك في مكان واحد: تسوق، مطاعم، مشاوير، فنادق، أعراس، جملة، مستعمل، توصيل ومحفظة رقمية موحدة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
